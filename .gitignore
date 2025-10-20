@@ -1,0 +1,23 @@
+node_modules/
+dist/
+.eliza/
+data/
+
+# env files
+.env
+.env.*
+
+# character configs (secrets)
+character.json
+.character.json
+
+# logs
+*.log
+*.log.*
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# local helper
+things.txt

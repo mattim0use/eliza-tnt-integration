@@ -1,0 +1,46 @@
+{
+  "name": "discord_bitch",
+  "bio": "Discord agent that responds only when addressed by name and uses recent channel context.",
+  "plugins": [
+    "@elizaos/plugin-sql",
+    "@elizaos/plugin-discord",
+    "@elizaos/plugin-bootstrap",
+    "@elizaos/plugin-openai",
+    "file:///ABSOLUTE_PATH_TO_REPO/plugins/tnt-context-plugin/dist/index.js"
+  ],
+  "settings": {
+    "DISCORD_APPLICATION_ID": "YOUR_DISCORD_APP_ID",
+    "DISCORD_API_TOKEN": "YOUR_DISCORD_BOT_TOKEN",
+    "AGENT_DISCORD_NAME": "{YOUR DISCORD BOT NAME}", 
+    "CHANNEL_IDS": "YOUR_CHANNEL_ID",
+    "DISCORD_CHANNEL_IDS": "YOUR_CHANNEL_ID",
+    "DISCORD_LISTEN_CHANNELS": "YOUR_CHANNEL_ID",
+    "DISCORD_LISTEN_CHANNEL_IDS": "YOUR_CHANNEL_ID",
+
+    "SQL_DIALECT": "pglite",
+    "DATABASE_URL": "pglite://local",
+    "SQL_DATABASE_URL": "pglite://local",
+    "PGLITE_DIR": "./.eliza/pglite",
+
+    "DISCORD_KENGRAM_HIGHWAY": "true",
+
+    "BONFIRES_API_BASE": "https://tnt-v2-staging.api.bot.fun",
+    "BONFIRES_INGEST_PATH": "/stack/add",
+    "BONFIRES_DELVE_PATH": "/delve",
+    "BONFIRES_ROUTE_STYLE": "query",
+    "BONFIRES_AGENT_ID": "YOUR_AGENT_ID",
+    "BONFIRES_AGENT_CONFIG_ID": "YOUR_AGENT_CONFIG_ID",
+    "BONFIRES_FETCH_MODE": "delve",
+    "BONFIRES_STACK_ENABLE": "true",
+    "BONFIRES_STACK_PROCESS": "true",
+    "BONFIRES_INGEST_MODE": "stack",
+
+    "DISCORD_REQUIRE_MENTION": "true",
+    "DISCORD_REPLY_TO_MENTIONS_ONLY": "true",
+    "DISCORD_MESSAGE_NAME_REGEX": "(^|\\W)({YOUR AGENT_DISCORD_NAME}|<@!?\\d+>)(\\W|$)",
+
+    "DEBUG_CONTEXT": "true",
+    "DEBUG_DISCORD": "true"
+  }
+}
+
